@@ -1,0 +1,8 @@
+The files in the `data` folder are made available under the Creative Commons
+Attribution 4.0 International licence (CC BY 4.0):
+https://creativecommons.org/licenses/by/4.0/
+
+The raw records were retrieved from public sources (the Pendle interface, public
+blockchain archive nodes and DefiLlama) and remain subject to the terms of those
+sources. The code in the `analysis` folder and `run_all.sh` is under the MIT
+licence (see LICENSE-CODE).
