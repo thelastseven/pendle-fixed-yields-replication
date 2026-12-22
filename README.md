@@ -1,6 +1,6 @@
 # Replication package
 
-**Informative but offset: fixed yields as forecasts of floating yields in decentralised finance**
+**Do implied yields forecast realised yields? Evidence from decentralised finance**
 
 This package holds the raw records and the code of the letter and its supplementary material. The processed panels and the result tables are not included; the code rebuilds every table and the figure from the raw records without network access.
 
@@ -28,7 +28,7 @@ The run takes about seven minutes on a laptop. It writes the intermediate panels
 | `analysis/` | The scripts, numbered in the order in which they run. |
 | `LICENSE-CODE`, `LICENSE-DATA` | MIT licence for the code; CC BY 4.0 for the data. |
 
-A run creates `data/interim` and `data/processed` (panels), `output/tables` (result tables in CSV), `output/figures` (Figure 1 of the letter is `Figure_1_v6`) and `letter` (formatted tables written by scripts 20, 22 and 26).
+A run creates `data/interim` and `data/processed` (panels), `output/tables` (result tables in CSV), `output/figures` (Figure 1 of the letter is `Figure_1_v8`) and `letter` (formatted tables written by scripts 20, 22 and 26).
 
 ## Scripts
 
@@ -47,11 +47,11 @@ Scripts 01, 03, 08, 10, 31, 32 and 36 collected the raw records from public sour
 | 22–24 | Pool size and trading, the unrestricted regressions, the decomposition of the gap and the within-market comparison. |
 | 25–27 | The market-level offset, simulated yields and expiry-date effects. |
 | 28 | Returns outside the exchange rate, and the results without particular groups of tokens. |
-| 29 | Figure 1 of the letter. |
+| 29, 38 | Figure 1 of the letter; 38 draws it with the labels used in the letter. |
 | 31, 32 | Notional: the list of markets, and the readings at the forecast dates. 32 also builds the Notional panel from the stored readings. |
 | 33, 35–37 | Notional: the sample screen, the estimates under the three floating benchmarks and the tables of Supplementary Part C. |
 
-Later scripts import functions from earlier ones, so the folder layout and the file names must be kept. Some scripts write tables that the letter and the supplement do not report.
+In the code and its output the implied yield of the letter is called the fixed yield, the maturity date the expiry, and the market-specific premium the offset or level. Later scripts import functions from earlier ones, so the folder layout and the file names must be kept. Some scripts write tables that the letter and the supplement do not report.
 
 ## Reproducibility check
 
