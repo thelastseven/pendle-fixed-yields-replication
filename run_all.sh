@@ -31,6 +31,7 @@ run analysis/27_v5_simulation_dates.py
 run analysis/28_v6_unrecorded_vaults.py --no-rpc
 run analysis/29_v6_figure.py
 run analysis/38_v8_figure.py
+run analysis/40_forecast_month_effects.py
 run analysis/32_notional_collect.py
 run analysis/35_notional_screen.py
 run analysis/33_notional_estimates.py

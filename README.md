@@ -26,6 +26,7 @@ The run takes about seven minutes on a laptop. It writes the intermediate panels
 | `data/asset_classification.csv` | The classification of the 471 screened markets: sample, asset class, and the basis and source of each decision. This file was compiled by hand from the sources named in it and is an input of the code. |
 | `data/promotion_check.csv` | The documentation check of the markets whose reward status was first unresolved, with the sources and the decision for each. Also compiled by hand. |
 | `analysis/` | The scripts, numbered in the order in which they run. |
+| `OUT_OF_SAMPLE_PLAN.md` | The plan, fixed on 23 December 2026, for testing the findings on markets that mature after the sample. |
 | `LICENSE-CODE`, `LICENSE-DATA` | MIT licence for the code; CC BY 4.0 for the data. |
 
 A run creates `data/interim` and `data/processed` (panels), `output/tables` (result tables in CSV), `output/figures` (Figure 1 of the letter is `Figure_1_v8`) and `letter` (formatted tables written by scripts 20, 22 and 26).
@@ -48,6 +49,7 @@ Scripts 01, 03, 08, 10, 31, 32 and 36 collected the raw records from public sour
 | 25–27 | The market-level offset, simulated yields and expiry-date effects. |
 | 28 | Returns outside the exchange rate, and the results without particular groups of tokens. |
 | 29, 38 | Figure 1 of the letter; 38 draws it with the labels used in the letter. |
+| 40 | Forecast-month effects in the within-market results (Supplementary Section S8). |
 | 31, 32 | Notional: the list of markets, and the readings at the forecast dates. 32 also builds the Notional panel from the stored readings. |
 | 33, 35–37 | Notional: the sample screen, the estimates under the three floating benchmarks and the tables of Supplementary Part C. |
 
