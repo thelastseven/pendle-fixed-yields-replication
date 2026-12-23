@@ -2,6 +2,8 @@
 
 **Do implied yields forecast realised yields? Evidence from decentralised finance**
 
+Archived release v1.0.0: https://doi.org/10.5281/zenodo.25551582 (all versions: https://doi.org/10.5281/zenodo.25551581)
+
 This package holds the raw records and the code of the letter and its supplementary material. The processed panels and the result tables are not included; the code rebuilds every table and the figure from the raw records without network access.
 
 ## How to run
