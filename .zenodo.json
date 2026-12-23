@@ -1,0 +1,15 @@
+{
+  "title": "Replication package: Do implied yields forecast realised yields? Evidence from decentralised finance",
+  "upload_type": "dataset",
+  "description": "Raw data and code for the letter \"Do implied yields forecast realised yields? Evidence from decentralised finance\". The package contains the raw public records (Pendle market data, contract exchange rates read from blockchain archive nodes, Notional market data), the classification of markets with its sources, and the extraction and estimation code. The code is released under the MIT licence and the data under CC BY 4.0; see LICENSE-CODE and LICENSE-DATA.",
+  "creators": [
+    {
+      "name": "Ngo, Vu Minh",
+      "affiliation": "University of Economics Ho Chi Minh City",
+      "orcid": "0000-0002-0997-4720"
+    }
+  ],
+  "license": "cc-by-4.0",
+  "keywords": ["implied yield", "realised yield", "expectations hypothesis", "forecast accuracy", "liquidity", "yield tokenisation", "decentralised finance"],
+  "access_right": "open"
+}
