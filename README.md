@@ -50,6 +50,7 @@ Scripts 01, 03, 08, 10, 31, 32 and 36 collected the raw records from public sour
 | 28 | Returns outside the exchange rate, and the results without particular groups of tokens. |
 | 29, 38 | Figure 1 of the letter; 38 draws it with the labels used in the letter. |
 | 40 | Forecast-month effects in the within-market results (Supplementary Section S8). |
+| 41 | List of tokens and blockchains in the sample (Supplementary Table S44). |
 | 31, 32 | Notional: the list of markets, and the readings at the forecast dates. 32 also builds the Notional panel from the stored readings. |
 | 33, 35–37 | Notional: the sample screen, the estimates under the three floating benchmarks and the tables of Supplementary Part C. |
 
